@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gopika-portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.12.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+     <div id="header">
+        <div class="container">
+            <nav>
+                <img src="logo gopika.jpg" alt="" class="logo">
+                <ul id="sidemenu">
+                    <li><a href="#header" >Home</a> </li>
+                    <li><a href="#about" >About</a></li>
+                    <li><a href="#projects" >Portfolio</a></li>
+                    <li><a href="#certifications" >Certifications</a></li>
+                    <li><a href="#contact" >Contact</a></li>
+                    <i class="bi bi-x" onclick="closemenu()"></i>
+                </ul>
+                <i class="bi bi-list" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <h1>Hi, I'm GOPIKA VS </h1>
+            </div>
+        </div>
+     </div>
+
+     <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="abt-col-1"><img src="gop.jpeg" alt="" >
+                </div>
+                <div class="abt-col-2">
+                  <h2 class="sub">About Me</h2>
+                  <p>I am currently pursuing a Bachelor's degree in Computer Science at Vimala College Autonomous,
+                     Thrissur, with a focused ambition to become a proficient full-stack web developer. 
+                     Equipped with solid proficiency in HTML, CSS, JavaScript.  My goal is to leverage my skills 
+                     and knowledge to add substantial value, ensuring that I am a strong fit for current
+                      opportunities in web development.</p>
+
+                      <div class="tab">
+                        <p class="tab-links active-link" onclick="opentab('Skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('Experience')">Experience</p>
+                        <!-- <p class="tab-links" onclick="opentab('Certifications')">Certifications/Short courses</p> -->
+                        <p class="tab-links" onclick="opentab('Education')">Education</p>
+                      </div>
+                      <div class="tab-contents active-tab" id="Skills">
+                        <ul>
+                            <li>HTML </li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                       </ul>
+                      </div>
+                      <div class="tab-contents" id="Experience">
+                        <ul>
+                            <li><span> Akshaya Centre Staff</span><br>Completed a one-month full-time internship from Akshaya Center.</li>
+                            <li><span> ValutOfCodes </span><br>Completed a one-month  online internship from ValutOfCodes.</li>
+                       </ul>
+                      </div>
+                      
+                      <div class="tab-contents" id="Education">
+                        <ul>
+                            <li><span> 2023-Current</span><br>Bsc Computer Science From Vimala college (Autonomous)</li>
+                            <li><span> 2021-2023</span><br> Computer Science From GHSS Kuthuparamba </li>
+                       </ul>
+                      </div>
+                </div>
+            </div>
+        </div>
+     </div>
+
+     <div id="projects">
+        <div class="container">
+            <h2 class="sub">Projects</h2>
+            <div class="projects-list">
+                <div>
+                    <h3>Instagram clone</h3>
+                    <p>I developed a responsive Instagram clone using HTML and CSS to strengthen my frontend development skills. <br>
+                         This project replicates the core design elements of Instagram, including the layout, navigation 
+                         bar, profile section, and feed structure. <br>  I enhanced my understanding
+                         of modern web design principles, responsive layouts, and CSS styling techniques.</p>
+                         <a href="https://gopik-vs.github.io/instagram-clone/" target="_blank">view</a>
+                </div>
+
+                 <div>
+                    <h3>Resume Builder</h3>
+                    <p>As part of my internship at VaultofCodes, I developed a Resume Builder web application that allows users to create professional resumes by entering details through an interactive form with a real-time preview and download option. The project strengthened my skills in HTML, CSS and JavaScript while giving me practical experience in building user-friendly web applications.</p>
+                         <a href="https://gopik-vs.github.io/Resume-Builder/" target="_blank">view</a>
+                </div>
+            </div>
+        </div>
+                
+          
+
+     <div id="certifications">
+        <div class="container">
+            <h2 class="sub">Certifications</h2>
+            <div class="Certifications-list">
+                <div>
+                <ul>
+                    <li>Internship Certificate from Akshaya Center. </li>
+                     <li>Internship Certificate from ValutOfCodes</li>
+                    <li>Front-end Software Engineering Job Simulation by Skyscanner</li>
+                    <li>Full Stack Skill Certification by One Roadmap.</li>
+                    <li>Frontend Skill Certification by One Roadmap.</li>
+                    <li>Solutions Architecture Job Simulation by AWS.</li>
+                    <li>Cybersecurity Analyst Job Simulation by TATA.</li>
+                    <li>Advanced Software Engineering Job Simulation by Walmart Global Tech.</li>
+                    <li>How To CSS Course by Codekaro.</li>
+                   
+               </ul>
+                    <a href="certi.html" target="_blank">certificates</a>
+               </div>
+               
+            </div>
+        </div>
+     </div>
+
+     <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h2 class="sub">Contact Me</h2>
+                    <p><i class="bi bi-envelope-fill"></i>itsgopikavs@gmail.com</p>
+                    <div class="social-icons">
+                       <a href="https://www.linkedin.com/in/gopika-v-s" target="_blank" ><i class="bi bi-linkedin"></i></a>
+                       <a href="https://github.com/gopik-VS" target="_blank"> <i class="bi bi-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="GOPIKA RESUME.pdf (2).pdf" download class="btn" >Download CV</a>
+        </div>
+       
+     </div>
+     <footer>
+        <p> copyright &copy; 2025 Gopika.</p>
+     </footer>
+
+
+     <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+
+        function opentab(tabname){
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link");
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        
+        }
+     </script>
+
+     <script>
+        var sidemenu = document.getElementById("sidemenu")
+
+        function openmenu(){
+             sidemenu.style.right = "0";
+        }
+        function closemenu(){
+             sidemenu.style.right = "-200px";
+        }
+
+     </script>
+
+
+</body>
+</html>
